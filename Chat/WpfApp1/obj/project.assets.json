@@ -1,11 +1,30 @@
 {
   "version": 4,
   "targets": {
-    "net10.0-windows": {}
+    "net10.0-windows": {
+      "ChatServer/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/ChatServer.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ChatServer.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "ChatServer/1.0.0": {
+      "type": "project",
+      "path": "../ChatServer/ChatServer.csproj",
+      "msbuildProject": "../ChatServer/ChatServer.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net10.0-windows": []
+    "net10.0-windows": [
+      "ChatServer >= 1.0.0"
+    ]
   },
   "packageFolders": {
     "C:\\Users\\mikha\\.nuget\\packages\\": {},
@@ -39,7 +58,11 @@
         "net10.0-windows": {
           "framework": "net10.0-windows7.0",
           "targetAlias": "net10.0-windows",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\mikha\\source\\repos\\crubl\\OOP\\Chat\\ChatServer\\ChatServer.csproj": {
+              "projectPath": "C:\\Users\\mikha\\source\\repos\\crubl\\OOP\\Chat\\ChatServer\\ChatServer.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

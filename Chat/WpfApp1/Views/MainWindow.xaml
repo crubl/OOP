@@ -7,71 +7,70 @@
 	<Window.DataContext>
 		<vm:MainViewModel/>
 	</Window.DataContext>
-	<Window.Resources>
-	
-		<DataTemplate x:Key="MessageTemplate">
-			<Border Margin="4" Padding="8" CornerRadius="6" Background="#F0F0F0"
+    <Window.Resources>
+
+        <BooleanToVisibilityConverter x:Key="BoolToVis"/>
+
+        <DataTemplate x:Key="MessageTemplate">
+            <Border Margin="4" Padding="8" CornerRadius="6" Background="#F0F0F0"
                     HorizontalAlignment="Left" MaxWidth="500">
-				<StackPanel>
-					<StackPanel Orientation="Horizontal">
-						<TextBlock Text="{Binding Sender}" FontWeight="Bold"/>
-						<TextBlock Text="  " />
-						<TextBlock Text="{Binding Time}" Foreground="Gray" FontSize="11"/>
-					</StackPanel>
-					<TextBlock Text="{Binding Text}" TextWrapping="Wrap" Margin="0,4,0,0"/>
-					<StackPanel Orientation="Horizontal" Margin="0,4,0,0"
+                <StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="{Binding Sender}" FontWeight="Bold"/>
+                        <TextBlock Text="  " />
+                        <TextBlock Text="{Binding Time}" Foreground="Gray" FontSize="11"/>
+                    </StackPanel>
+                    <TextBlock Text="{Binding Text}" TextWrapping="Wrap" Margin="0,4,0,0"/>
+                    <StackPanel Orientation="Horizontal" Margin="0,4,0,0"
                                 Visibility="{Binding CanEdit, Converter={StaticResource BoolToVis}}">
-						<Button Content="Редактировать" FontSize="11" Margin="0,0,4,0"
+                        <Button Content="Редактировать" FontSize="11" Margin="0,0,4,0"
                                 Command="{Binding DataContext.EditCommand, RelativeSource={RelativeSource AncestorType=Window}}"
                                 CommandParameter="{Binding}"/>
-						<Button Content="Удалить" FontSize="11"
+                        <Button Content="Удалить" FontSize="11"
                                 Command="{Binding DataContext.DeleteCommand, RelativeSource={RelativeSource AncestorType=Window}}"
                                 CommandParameter="{Binding}"/>
-					</StackPanel>
-				</StackPanel>
-			</Border>
-		</DataTemplate>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+        </DataTemplate>
 
-	
-		<DataTemplate x:Key="MyMessageTemplate">
-			<Border Margin="4" Padding="8" CornerRadius="6" Background="#DCF8C6"
+        <DataTemplate x:Key="MyMessageTemplate">
+            <Border Margin="4" Padding="8" CornerRadius="6" Background="#DCF8C6"
                     HorizontalAlignment="Right" MaxWidth="500">
-				<StackPanel>
-					<StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
-						<TextBlock Text="{Binding Time}" Foreground="Gray" FontSize="11"/>
-						<TextBlock Text="  " />
-						<TextBlock Text="{Binding Sender}" FontWeight="Bold"/>
-					</StackPanel>
-					<TextBlock Text="{Binding Text}" TextWrapping="Wrap" Margin="0,4,0,0"/>
-					<StackPanel Orientation="Horizontal" Margin="0,4,0,0" HorizontalAlignment="Right"
+                <StackPanel>
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                        <TextBlock Text="{Binding Time}" Foreground="Gray" FontSize="11"/>
+                        <TextBlock Text="  " />
+                        <TextBlock Text="{Binding Sender}" FontWeight="Bold"/>
+                    </StackPanel>
+                    <TextBlock Text="{Binding Text}" TextWrapping="Wrap" Margin="0,4,0,0"/>
+                    <StackPanel Orientation="Horizontal" Margin="0,4,0,0" HorizontalAlignment="Right"
                                 Visibility="{Binding CanEdit, Converter={StaticResource BoolToVis}}">
-						<Button Content="Редактировать" FontSize="11" Margin="0,0,4,0"
+                        <Button Content="Редактировать" FontSize="11" Margin="0,0,4,0"
                                 Command="{Binding DataContext.EditCommand, RelativeSource={RelativeSource AncestorType=Window}}"
                                 CommandParameter="{Binding}"/>
-						<Button Content="Удалить" FontSize="11"
+                        <Button Content="Удалить" FontSize="11"
                                 Command="{Binding DataContext.DeleteCommand, RelativeSource={RelativeSource AncestorType=Window}}"
                                 CommandParameter="{Binding}"/>
-					</StackPanel>
-				</StackPanel>
-			</Border>
-		</DataTemplate>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+        </DataTemplate>
 
+        <DataTemplate x:Key="SystemMessageTemplate">
+            <Border Margin="4" Padding="4" HorizontalAlignment="Center">
+                <TextBlock Text="{Binding Text}" FontStyle="Italic" Foreground="Gray" FontSize="12"/>
+            </Border>
+        </DataTemplate>
 
-		<DataTemplate x:Key="SystemMessageTemplate">
-			<Border Margin="4" Padding="4" HorizontalAlignment="Center">
-				<TextBlock Text="{Binding Text}" FontStyle="Italic" Foreground="Gray" FontSize="12"/>
-			</Border>
-		</DataTemplate>
-
-		<vm:MessageTemplateSelector x:Key="MessageTemplateSelector"
+        <vm:MessageTemplateSelector x:Key="MessageTemplateSelector"
                                     Normal="{StaticResource MessageTemplate}"
                                     Mine="{StaticResource MyMessageTemplate}"
                                     System="{StaticResource SystemMessageTemplate}"/>
 
-		<BooleanToVisibilityConverter x:Key="BoolToVis"/>
-	</Window.Resources>
+    </Window.Resources>
 
-	<Grid>
+    <Grid>
 		<Grid.ColumnDefinitions>
 			<ColumnDefinition Width="220"/>
 			<ColumnDefinition Width="*"/>

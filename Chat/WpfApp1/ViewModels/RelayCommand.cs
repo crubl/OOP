@@ -1,4 +1,4 @@
-ìusing System.Windows.Input;
+using System.Windows.Input;
 
 namespace WpfApp1.ViewModels;
 

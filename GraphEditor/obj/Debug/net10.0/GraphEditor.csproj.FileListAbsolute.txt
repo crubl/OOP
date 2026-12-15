@@ -91,3 +91,6 @@
 /Users/kazak/Coding/Codes/OOP/GraphEditor/obj/Debug/net10.0/GraphEditor.pdb
 /Users/kazak/Coding/Codes/OOP/GraphEditor/obj/Debug/net10.0/GraphEditor.genruntimeconfig.cache
 /Users/kazak/Coding/Codes/OOP/GraphEditor/obj/Debug/net10.0/ref/GraphEditor.dll
+C:\Users\mikha\OneDrive\Документы\GitHub\OOP\GraphEditor\obj\Debug\net10.0\GraphEditor.dll
+C:\Users\mikha\OneDrive\Документы\GitHub\OOP\GraphEditor\obj\Debug\net10.0\refint\GraphEditor.dll
+C:\Users\mikha\OneDrive\Документы\GitHub\OOP\GraphEditor\obj\Debug\net10.0\GraphEditor.pdb

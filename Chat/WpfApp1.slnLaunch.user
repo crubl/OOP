@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "ChatServer\\ChatServer.csproj",
+        "Action": "Start",
+        "DebugTarget": "ChatServer"
+      },
+      {
+        "Path": "WpfApp1\\WpfApp1.csproj",
+        "Action": "Start",
+        "DebugTarget": "WpfApp1"
+      }
+    ]
+  }
+]

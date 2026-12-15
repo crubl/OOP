@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\ChatServer",
+    "\\WpfApp1",
+    "\\WpfApp1\\bin",
+    "\\WpfApp1\\Networking",
+    "\\WpfApp1\\obj",
+    "\\WpfApp1\\ViewModels",
+    "\\WpfApp1\\Views"
+  ],
+  "SelectedNode": "\\WpfApp1\\Views\\EditDialog.xaml",
+  "PreviewInSolutionExplorer": false
+}
