@@ -28,6 +28,7 @@ public class Envelope
     [JsonPropertyName("list")] public List<string>? List { get; set; }
     [JsonPropertyName("messages")] public List<ChatMessageDto>? Messages { get; set; }
     [JsonPropertyName("newText")] public string? NewText { get; set; }
+    [JsonPropertyName("sessionId")] public string? SessionId { get; set; }
 }
 
 public class ChatMessageDto
