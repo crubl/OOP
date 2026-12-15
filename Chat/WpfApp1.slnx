@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ChatServer.Tests/ChatServer.Tests.csproj" Id="bb8076d7-2071-482a-b253-b43cc5b53dbd" />
+  <Project Path="ChatServer/ChatServer.csproj" Id="c9b5e172-b243-4e61-b027-40b8e45699f4" />
+  <Project Path="WpfApp1/WpfApp1.csproj" />
+</Solution>
