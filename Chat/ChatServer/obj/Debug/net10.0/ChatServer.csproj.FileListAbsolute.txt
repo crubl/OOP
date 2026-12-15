@@ -1,0 +1,17 @@
+C:\Users\mikha\source\repos\crubl\OOP\Chat\ChatServer\bin\Debug\net10.0\ChatServer.exe
+C:\Users\mikha\source\repos\crubl\OOP\Chat\ChatServer\bin\Debug\net10.0\ChatServer.deps.json
+C:\Users\mikha\source\repos\crubl\OOP\Chat\ChatServer\bin\Debug\net10.0\ChatServer.runtimeconfig.json
+C:\Users\mikha\source\repos\crubl\OOP\Chat\ChatServer\bin\Debug\net10.0\ChatServer.runtimeconfig.dev.json
+C:\Users\mikha\source\repos\crubl\OOP\Chat\ChatServer\bin\Debug\net10.0\ChatServer.dll
+C:\Users\mikha\source\repos\crubl\OOP\Chat\ChatServer\bin\Debug\net10.0\ChatServer.pdb
+C:\Users\mikha\source\repos\crubl\OOP\Chat\ChatServer\obj\Debug\net10.0\ChatServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mikha\source\repos\crubl\OOP\Chat\ChatServer\obj\Debug\net10.0\ChatServer.AssemblyInfoInputs.cache
+C:\Users\mikha\source\repos\crubl\OOP\Chat\ChatServer\obj\Debug\net10.0\ChatServer.AssemblyInfo.cs
+C:\Users\mikha\source\repos\crubl\OOP\Chat\ChatServer\obj\Debug\net10.0\ChatServer.csproj.CoreCompileInputs.cache
+C:\Users\mikha\source\repos\crubl\OOP\Chat\ChatServer\obj\Debug\net10.0\ChatServer.sourcelink.json
+C:\Users\mikha\source\repos\crubl\OOP\Chat\ChatServer\obj\Debug\net10.0\ChatServer.dll
+C:\Users\mikha\source\repos\crubl\OOP\Chat\ChatServer\obj\Debug\net10.0\refint\ChatServer.dll
+C:\Users\mikha\source\repos\crubl\OOP\Chat\ChatServer\obj\Debug\net10.0\ChatServer.pdb
+C:\Users\mikha\source\repos\crubl\OOP\Chat\ChatServer\obj\Debug\net10.0\ChatServer.genruntimeconfig.cache
+C:\Users\mikha\source\repos\crubl\OOP\Chat\ChatServer\obj\Debug\net10.0\ref\ChatServer.dll
+C:\Users\mikha\source\repos\crubl\OOP\Chat\ChatServer\obj\Debug\net10.0\ChatServer.csproj.Up2Date
